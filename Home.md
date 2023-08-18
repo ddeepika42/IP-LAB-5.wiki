@@ -59,6 +59,8 @@ The DHCP release message ends the users lease. Yes it does issue an achknowledgm
 
 ### n)Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets.
 Yes, they appear to be broadcasts sent out by the network to build up the known IP addresses by the clients network.
+![2 10(1)](https://github.com/ddeepika42/IP-LAB-5/assets/59677495/5cb9dbbf-4756-434a-a285-c2371a08c72b)
+
 
 
 
